@@ -1,0 +1,37 @@
+[
+    {
+        "instruction": "What is supervised fine-tuning in LLMs?",
+        "input": "",
+        "output": "Supervised fine-tuning is the process of training a pretrained language model on high-quality human-labeled instruction and response pairs to make it follow instructions better."
+    },
+    {
+        "instruction": "Explain RLHF in simple terms.",
+        "input": "",
+        "output": "RLHF stands for Reinforcement Learning from Human Feedback, where humans rank model outputs and the model learns to generate better responses based on those rankings."
+    },
+    {
+        "instruction": "What is LoRA and why is it used?",
+        "input": "",
+        "output": "LoRA is a parameter-efficient fine-tuning technique that freezes the base model and trains only small adapter layers, reducing memory usage and training cost."
+    },
+    {
+        "instruction": "Define LoRA in machine learning.",
+        "input": "",
+        "output": "LoRA, or Low-Rank Adaptation, is a parameter-efficient fine-tuning technique that adapts large language models by training small low-rank matrices while keeping the base model frozen."
+    },
+    {
+        "instruction": "What does LoRA mean in LLM fine-tuning?",
+        "input": "",
+        "output": "In large language models, LoRA refers to Low-Rank Adaptation, a method that fine-tunes models efficiently by updating only a small subset of parameters."
+    },
+    {
+        "instruction": "Explain LoRA in simple terms.",
+        "input": "",
+        "output": "LoRA is a technique that improves a large AI model by changing only a few important parameters instead of retraining the entire model."
+    },
+    {
+        "instruction": "What is Low-Rank Adaptation?",
+        "input": "",
+        "output": "Low-Rank Adaptation is a fine-tuning approach that reduces memory and computation costs by introducing trainable low-rank layers into a frozen pretrained model."
+    }
+]

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+
+# Model artifacts (CRITICAL)
+finetuned_model/
+lora_adapter/
+merged_model/
+
+# HuggingFace cache
+.cache/
